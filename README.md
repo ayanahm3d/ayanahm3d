@@ -25,5 +25,5 @@ BS Cybersecurity student at COMSATS University Islamabad focused on **Linux syst
 ---
 
 ### 📫 Connect with Me
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your email if you want it public]
+- **LinkedIn:** www.linkedin.com/in/ayan-ahmed-a2a6a8405
+- **Email:** ayanahmedch2006@gmail.com
